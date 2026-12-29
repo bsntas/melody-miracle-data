@@ -2,6 +2,154 @@
   {
     "bhajans": [
       {
+        "addedAt": 1797772180493,
+        "bhajan_deity": "Ganesha",
+        "bhajan_id": "parvathi-tanaya-siddhi-vinayaka",
+        "bhajan_title": "Parvathi Tanaya Siddhi Vinayaka",
+        "id": "e_mxvv50cszvmm",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Ashik",
+          "Gigme"
+        ]
+      },
+      {
+        "addedAt": 1797771448422,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "terey-siwa-prabhu-koi-nahin",
+        "bhajan_title": "Terey Siwa Prabhu Koi Nahin",
+        "id": "e_mxvupbhikrd5",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Gigme",
+          "Gyalchen"
+        ]
+      },
+      {
+        "addedAt": 1797770927962,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "gopala-giridhara-bala",
+        "bhajan_title": "Gopala Giridhara Bala",
+        "id": "e_mxvue5war0yc",
+        "pitch": "4 Pancham / F",
+        "pitch_indian": "4 Pancham",
+        "pitch_western": "F",
+        "singers": [
+          "Karam"
+        ]
+      },
+      {
+        "addedAt": 1797771094171,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "omkara-priya-sai-rama",
+        "bhajan_title": "Omkara Priya Sai Rama",
+        "id": "e_mxvuhq57vf9r",
+        "pitch": "7 Pancham / B",
+        "pitch_indian": "7 Pancham",
+        "pitch_western": "B",
+        "singers": [
+          "Bhawana"
+        ]
+      },
+      {
+        "addedAt": 1797773694076,
+        "bhajan_deity": "Shiva",
+        "bhajan_id": "jaya-jagadeesha-harey-jaya-govinda",
+        "bhajan_title": "Jaya Jagadeesha Hare Jaya Govinda Hare",
+        "id": "e_mxvw1g8rkw6n",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Bishal"
+        ]
+      },
+      {
+        "addedAt": 1797771413624,
+        "bhajan_deity": "Devi",
+        "bhajan_id": "sathya-swaroopini-ma-sai-prema",
+        "bhajan_title": "Sathya Swaroopini Maa Sai Premaswaroopini",
+        "id": "e_mxvuokmwkocy",
+        "pitch": "4 Pancham / F",
+        "pitch_indian": "4 Pancham",
+        "pitch_western": "F",
+        "singers": [
+          "Ashik"
+        ]
+      },
+      {
+        "addedAt": 1797772333256,
+        "bhajan_deity": "Rama, Narayana",
+        "bhajan_id": "atma-rama-ananda-ramana",
+        "bhajan_title": "Atma Rama Ananda Ramana",
+        "id": "e_mxvv8a8852nx",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Isha"
+        ]
+      },
+      {
+        "addedAt": 1797770823601,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "ananda-sagara-muralidhara",
+        "bhajan_title": "Ananda Sagara Muralidhara",
+        "id": "e_mxvubxdcrlrq",
+        "pitch": "6 Madhyam / D",
+        "pitch_indian": "6 Madhyam",
+        "pitch_western": "D",
+        "singers": [
+          "Sayujya"
+        ]
+      },
+      {
+        "addedAt": 1797771845449,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "gopala-radha-lola",
+        "bhajan_title": "Gopala Radha Lola",
+        "id": "e_mxvuxtu1xy6k",
+        "pitch": "5 Pancham / G",
+        "pitch_indian": "5 Pancham",
+        "pitch_western": "G",
+        "singers": [
+          "Pemila"
+        ],
+        "notes": "Test"
+      }
+    ],
+    "createdAt": "2026-12-20T12:42:44.505Z",
+    "currentBhajan": "e_mxvwkwxphfey",
+    "date": "2026-12-20",
+    "id": "weekendbhajansecityhsr-2026-12-20",
+    "isBackdated": false,
+    "label": "Weekend Bhajans E-City HSR",
+    "phase": "playing",
+    "roomCode": "weekendbhajansecityhsr-2026-12-20",
+    "series": "Weekend Bhajans E-City HSR",
+    "startedAt": "2026-12-20T13:50:02.173Z",
+    "status": "completed",
+    "singers": [
+      "Ashik",
+      "Gigme",
+      "Gyalchen",
+      "Karam",
+      "Bhawana",
+      "Bishal",
+      "Isha",
+      "Sayujya",
+      "Pemila"
+    ],
+    "endedAt": "2026-12-20T14:38:00.550Z",
+    "duration": 2878
+  },
+  {
+    "bhajans": [
+      {
         "addedAt": 1797093903975,
         "bhajan_deity": "Ganesha",
         "bhajan_id": "sharanam-sharanam-paahi-gajananam",
@@ -3856,7 +4004,8 @@
       }
     ],
     "series": "Weekend Bhajans E-City HSR",
-    "label": "Weekend Bhajans E-City HSR"
+    "label": "Weekend Bhajans E-City HSR",
+    "id": "weekendbhajansecityhsr-2026-05-23"
   },
   {
     "id": "weekendbhaja-2026-05-16",
@@ -12433,152 +12582,5 @@
     "createdAt": "2026-06-28T06:39:50.116Z",
     "startTime": null,
     "duration": null
-  },
-  {
-    "bhajans": [
-      {
-        "addedAt": 1797772180493,
-        "bhajan_deity": "Ganesha",
-        "bhajan_id": "parvathi-tanaya-siddhi-vinayaka",
-        "bhajan_title": "Parvathi Tanaya Siddhi Vinayaka",
-        "id": "e_mxvv50cszvmm",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Ashik",
-          "Gigme"
-        ]
-      },
-      {
-        "addedAt": 1797771448422,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "terey-siwa-prabhu-koi-nahin",
-        "bhajan_title": "Terey Siwa Prabhu Koi Nahin",
-        "id": "e_mxvupbhikrd5",
-        "pitch": "2 Pancham / D",
-        "pitch_indian": "2 Pancham",
-        "pitch_western": "D",
-        "singers": [
-          "Gigme",
-          "Gyalchen"
-        ]
-      },
-      {
-        "addedAt": 1797770927962,
-        "bhajan_deity": "Krishna",
-        "bhajan_id": "gopala-giridhara-bala",
-        "bhajan_title": "Gopala Giridhara Bala",
-        "id": "e_mxvue5war0yc",
-        "pitch": "4 Pancham / F",
-        "pitch_indian": "4 Pancham",
-        "pitch_western": "F",
-        "singers": [
-          "Karam"
-        ]
-      },
-      {
-        "addedAt": 1797771094171,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "omkara-priya-sai-rama",
-        "bhajan_title": "Omkara Priya Sai Rama",
-        "id": "e_mxvuhq57vf9r",
-        "pitch": "7 Pancham / B",
-        "pitch_indian": "7 Pancham",
-        "pitch_western": "B",
-        "singers": [
-          "Bhawana"
-        ]
-      },
-      {
-        "addedAt": 1797773694076,
-        "bhajan_deity": "Shiva",
-        "bhajan_id": "jaya-jagadeesha-harey-jaya-govinda",
-        "bhajan_title": "Jaya Jagadeesha Hare Jaya Govinda Hare",
-        "id": "e_mxvw1g8rkw6n",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Bishal"
-        ]
-      },
-      {
-        "addedAt": 1797771413624,
-        "bhajan_deity": "Devi",
-        "bhajan_id": "sathya-swaroopini-ma-sai-prema",
-        "bhajan_title": "Sathya Swaroopini Maa Sai Premaswaroopini",
-        "id": "e_mxvuokmwkocy",
-        "pitch": "4 Pancham / F",
-        "pitch_indian": "4 Pancham",
-        "pitch_western": "F",
-        "singers": [
-          "Ashik"
-        ]
-      },
-      {
-        "addedAt": 1797772333256,
-        "bhajan_deity": "Rama, Narayana",
-        "bhajan_id": "atma-rama-ananda-ramana",
-        "bhajan_title": "Atma Rama Ananda Ramana",
-        "id": "e_mxvv8a8852nx",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Isha"
-        ]
-      },
-      {
-        "addedAt": 1797770823601,
-        "bhajan_deity": "Krishna",
-        "bhajan_id": "ananda-sagara-muralidhara",
-        "bhajan_title": "Ananda Sagara Muralidhara",
-        "id": "e_mxvubxdcrlrq",
-        "pitch": "6 Madhyam / D",
-        "pitch_indian": "6 Madhyam",
-        "pitch_western": "D",
-        "singers": [
-          "Sayujya"
-        ]
-      },
-      {
-        "addedAt": 1797771845449,
-        "bhajan_deity": "Krishna",
-        "bhajan_id": "gopala-radha-lola",
-        "bhajan_title": "Gopala Radha Lola",
-        "id": "e_mxvuxtu1xy6k",
-        "pitch": "5 Pancham / G",
-        "pitch_indian": "5 Pancham",
-        "pitch_western": "G",
-        "singers": [
-          "Pemila"
-        ]
-      }
-    ],
-    "createdAt": "2026-12-20T12:42:44.505Z",
-    "currentBhajan": "e_mxvwkwxphfey",
-    "date": "2026-12-20",
-    "id": "weekendbhajansecityhsr-2026-12-20",
-    "isBackdated": false,
-    "label": "Weekend Bhajans E-City HSR",
-    "phase": "playing",
-    "roomCode": "weekendbhajansecityhsr-2026-12-20",
-    "series": "Weekend Bhajans E-City HSR",
-    "startedAt": "2026-12-20T13:50:02.173Z",
-    "status": "completed",
-    "singers": [
-      "Ashik",
-      "Gigme",
-      "Gyalchen",
-      "Karam",
-      "Bhawana",
-      "Bishal",
-      "Isha",
-      "Sayujya",
-      "Pemila"
-    ],
-    "endedAt": "2026-12-20T14:38:00.550Z",
-    "duration": 2878
   }
 ]
